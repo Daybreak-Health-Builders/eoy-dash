@@ -1,5 +1,5 @@
 {
-  "refreshedAt": "2026-12-01T03:29:06.823528Z",
+  "refreshedAt": "2026-12-02T11:31:12.013229Z",
   "totals": {
     "totalDistricts": 172,
     "formsSubmitted": 79,
@@ -4673,59 +4673,61 @@
   "synthesis": {
     "teacher_themes": [
       {
-        "label": "Tier 1 Classroom Support & Intervention Tools",
-        "explanation": "Districts want practical classroom resources such as de-escalation tools, sticker charts, downloadable handouts, landing pages, and monthly teacher communities to support student mental health proactively.",
+        "label": "Classroom Mental Health Literacy & Early Identification",
+        "explanation": "Districts want teachers to recognize early warning signs of anxiety, depression, suicide risk, and students struggling in silence.",
+        "districts": [
+          "Livingston Parish",
+          "Wayne County",
+          "Lammersville Joint",
+          "East Whittier City Elementary",
+          "Chicago Heights 170"
+        ]
+      },
+      {
+        "label": "Tier 1 & Classroom-Level Intervention Tools",
+        "explanation": "Interest in practical de-escalation tools, classroom resources, sticker charts, downloadable materials, and landing pages teachers can access independently.",
         "districts": [
           "Escondido Union",
           "Lompoc",
-          "Buena Park Elementary"
-        ]
-      },
-      {
-        "label": "Early Identification of Struggling Students",
-        "explanation": "Interest in helping teachers recognize students who are struggling\u2014including high performers struggling in silence, early symptom checkers, and warning signs such as suicide indicators.",
-        "districts": [
-          "Lammersville Joint",
-          "Livingston Parish",
-          "East Whittier City Elementary"
-        ]
-      },
-      {
-        "label": "Special Populations & Diverse Needs",
-        "explanation": "Requests for content tailored to students with IEPs/special needs, cultural diversity resources, and bilingual therapist availability.",
-        "districts": [
-          "Rowland Unified",
+          "Buena Park Elementary",
           "Chicago Heights 170",
-          "Belmont-Redwood Shores Elementary"
+          "Oconee County"
         ]
       },
       {
-        "label": "Formal Teacher Professional Learning / PD Sessions",
-        "explanation": "Multiple districts want structured PD sessions hosted by Daybreak, ranging from 1-hour sessions to full PD-day presentations and professional learning for middle and high school staff.",
+        "label": "Teacher Professional Learning / PD Sessions",
+        "explanation": "Multiple districts expressed interest in formal PD sessions, professional learning slides, or hour-long training blocks delivered to teachers.",
         "districts": [
           "Rio Elementary",
           "Santa Barbara",
+          "Griffin-Spalding County Schools",
           "Jefferson County",
-          "Horizon Charters (District)"
+          "Reef-Sunset"
         ]
       },
       {
-        "label": "Counselor- or Principal-Mediated Teacher Outreach",
-        "explanation": "Several districts prefer a staged rollout where counselors or principals serve as the conduit to teachers rather than direct Daybreak-to-teacher engagement.",
+        "label": "Support for Students with IEPs & Special Needs",
+        "explanation": "Districts requested content specifically tailored to students with IEPs, behavior challenges, and special needs populations.",
+        "districts": [
+          "Rowland Unified"
+        ]
+      },
+      {
+        "label": "Phased or Deferred Rollout (Principals First)",
+        "explanation": "Several districts plan to introduce teacher resources only after establishing buy-in with principals, counselors, or social workers first.",
         "districts": [
           "Lansing 158",
-          "Manor Independent",
-          "Rockingham County Public Schools",
-          "Oconee County",
-          "Lincoln County Schools",
-          "Bladen County Schools"
+          "Bladen County Schools",
+          "Jackson County",
+          "Currituck County Schools",
+          "Rockingham County Public Schools"
         ]
       }
     ],
     "comms_channels": [
       {
-        "channel": "Text platform (ParentSquare / Peachjar / similar)",
-        "count": 52,
+        "channel": "Text platform (ParentSquare / Peachjar / Class Dojo / similar)",
+        "count": 55,
         "districts": [
           "East Whittier City Elementary",
           "Arp Independent",
@@ -4754,6 +4756,10 @@
           "San Jose",
           "Vista",
           "Rockingham County Public Schools",
+          "Dekalb Community Unit 428",
+          "Morongo",
+          "Bremen Community High 228",
+          "Park Forest 163",
           "Granville County Schools",
           "Keppel Union",
           "Siskiyou County Office of Education",
@@ -4764,17 +4770,15 @@
           "Alliance College",
           "Rowland Unified",
           "Lompoc",
-          "Rockport-Fulton Independent",
-          "Snowline Joint",
-          "Fulton County",
-          "Farmersville",
-          "Evans County",
           "Lompoc",
+          "Snowline Joint",
           "Burlingame Elementary",
           "The Accelerated School",
           "Mountain Empire",
           "East Whittier City Elementary",
-          "Martin County Schools",
+          "Fulton County",
+          "Farmersville",
+          "Evans County",
           "Santa Monica Malibu",
           "Del Valle",
           "South San Francisco",
@@ -4785,12 +4789,7 @@
           "Beaumont",
           "Redding",
           "Redding School District",
-          "Cobb County",
-          "Morongo",
-          "Dekalb Community Unit 428",
-          "Bremen Community High 228",
-          "Park Forest 163",
-          "Corpus Christi Independent"
+          "Cobb County"
         ]
       },
       {
@@ -4799,10 +4798,10 @@
         "districts": [
           "Hurst-Euless-Bedford Independent",
           "Arp Independent",
-          "Arp Independent",
           "Buena Park Elementary",
           "Union Elementary",
           "Horizon Charters (District)",
+          "Lammersville Joint",
           "Freeport 145",
           "Lansing 158",
           "Ferris Independent",
@@ -4817,31 +4816,28 @@
           "Escalon",
           "Griffin-Spalding County Schools",
           "San Jose",
-          "Atwood Heights 125",
-          "Chapel Hill CS",
-          "Lammersville Joint",
-          "Reef-Sunset",
-          "Wayne County",
-          "Fulton County",
-          "Evans County",
-          "Kipp Nor Cal",
-          "San Benito",
-          "Whiteville City Schools",
-          "Los Angeles",
-          "Martin County Schools",
-          "St. Ignatius",
-          "Streator Elementary 44",
-          "Dodge County",
-          "Cobb County",
-          "McHenry Community Consolidated 15",
-          "Livingston Parish",
+          "Dekalb Community Unit 428",
           "Bremen Community High 228",
           "Park Forest 163",
-          "Escondido Union",
-          "Helendale Elementary",
+          "Livingston Parish",
+          "Wayne County",
+          "Reef-Sunset",
+          "Fulton County",
+          "Evans County",
+          "San Benito",
+          "Atwood Heights 125",
+          "Whiteville City Schools",
+          "Chapel Hill CS",
+          "Kipp Nor Cal",
+          "Los Angeles",
           "Buford City",
-          "Lincoln County Schools",
-          "Dekalb Community Unit 428"
+          "Rockport-Fulton Independent",
+          "Helendale Elementary",
+          "Streator Elementary 44",
+          "Dodge County",
+          "McHenry Community Consolidated 15",
+          "Cobb County",
+          "St. Ignatius"
         ]
       },
       {
@@ -4850,21 +4846,22 @@
         "districts": [
           "Union Elementary",
           "Chicago Heights 170",
-          "Escalon",
           "Bladen County Schools",
           "Currituck County Schools",
           "Jackson County",
           "Joliet Public 86",
+          "Escalon",
           "International Community School",
+          "Dekalb Community Unit 428",
           "Morgan Hill",
-          "Granville County Schools",
-          "Wayne County",
           "Oconee County",
-          "Streator Elementary 44",
-          "Dodge County",
+          "Lincoln County Schools",
+          "Wayne County",
+          "Granville County Schools",
           "White County",
           "Beaumont",
-          "Dekalb Community Unit 428"
+          "Dodge County",
+          "Cobb County"
         ]
       },
       {
@@ -4874,10 +4871,10 @@
           "Freeport 145",
           "Chicago Heights 170",
           "Escalon",
-          "Livingston Parish",
           "Dekalb Community Unit 428",
-          "Streator Elementary 44",
-          "Willis Independent"
+          "Livingston Parish",
+          "Willis Independent",
+          "Streator Elementary 44"
         ]
       },
       {
@@ -4896,21 +4893,12 @@
         "count": 3,
         "districts": [
           "Rockingham County Public Schools",
-          "Fulton County",
-          "Ferris Independent"
+          "Ferris Independent",
+          "Fulton County"
         ]
       },
       {
-        "channel": "School / campus newsletter (site-based)",
-        "count": 3,
-        "districts": [
-          "Escondido Union",
-          "Lincoln County Schools",
-          "Chapel Hill CS"
-        ]
-      },
-      {
-        "channel": "MH Fair / community events",
+        "channel": "MH Fair / community event",
         "count": 1,
         "districts": [
           "Lammersville Joint"
@@ -4930,20 +4918,6 @@
         "districts": [
           "Ferris Independent"
         ]
-      },
-      {
-        "channel": "Class Dojo",
-        "count": 1,
-        "districts": [
-          "Manor Independent"
-        ]
-      },
-      {
-        "channel": "Direct parent communications",
-        "count": 1,
-        "districts": [
-          "Park Forest 163"
-        ]
       }
     ],
     "outstanding_items": [
@@ -4958,7 +4932,7 @@
         "district": "East Whittier City Elementary",
         "owner": "Brianna Masciel",
         "items": [
-          "Capture full outstanding items list (initial call was test/renewal only)"
+          "Capture full outstanding items list (initial entry was test/renewal only)"
         ]
       },
       {
@@ -4966,7 +4940,7 @@
         "owner": "Sarah Hough",
         "items": [
           "Develop plan of attack for care requests in onboarding",
-          "Send data summary to district"
+          "Sarah to send Data Summary to district"
         ]
       },
       {
@@ -4974,30 +4948,28 @@
         "owner": "Sarah Hough",
         "items": [
           "Lock down Dr. Alvarado introduction",
-          "Identify teachers and principals as resources if RIFs impact MH staff"
+          "Identify teachers and principals to support MH staff if RIFs occur"
         ]
       },
       {
-        "district": "Soledad",
-        "owner": "Daisy Leahy",
+        "district": "Wake County Schools",
+        "owner": "Sarah Hough",
         "items": [
-          "Obtain staff file (ETA July)",
-          "Confirm training dates"
+          "Process referrals before two-week deadline"
         ]
       },
       {
         "district": "Manor Independent",
         "owner": "Sarah Hough",
         "items": [
-          "Develop family surveys for 2026-27 school year",
-          "Send parent outreach materials for leadership folder"
+          "Create family surveys for 2026-27 school year"
         ]
       },
       {
         "district": "Bladen County Schools",
         "owner": "Sarah Hough",
         "items": [
-          "Pursue possible uninsured upsell opportunity"
+          "Explore uninsured upsell opportunity"
         ]
       },
       {
@@ -5011,30 +4983,22 @@
         "district": "Atwood Heights 125",
         "owner": "Monica Knott",
         "items": [
-          "Explain enrollment close-out and discharge process to district contact"
+          "Explain enrollment close-out and deactivation process to district"
         ]
       },
       {
-        "district": "Wake County Schools",
-        "owner": "Sarah Hough",
+        "district": "Soledad",
+        "owner": "Daisy Leahy",
         "items": [
-          "Confirm referral deadline (closing in approximately 2 weeks)"
-        ]
-      },
-      {
-        "district": "Kipp Nor Cal",
-        "owner": "Sarah Hough",
-        "items": [
-          "Account for provider vacancies",
-          "Update data list and BTS deck",
-          "Execute new MOU"
+          "Upload staff file (ETA July)",
+          "Confirm training dates"
         ]
       },
       {
         "district": "Dekalb Community Unit 428",
         "owner": "Monica Knott",
         "items": [
-          "Obtain staff file",
+          "Upload staff file",
           "Schedule kickoff and training/PD dates"
         ]
       },
@@ -5042,60 +5006,72 @@
         "district": "Sierra Sands",
         "owner": "Daisy Leahy",
         "items": [
-          "Schedule communications meeting and summer data review"
+          "Schedule summer communications meeting",
+          "Conduct data review"
         ]
       },
       {
         "district": "San Benito",
         "owner": "Sarah Hough",
         "items": [
-          "Send current staff list and refreshed BTS materials",
+          "Send current staff list to district",
+          "Prepare refreshed BTS materials",
           "Set up async training/update for fall"
+        ]
+      },
+      {
+        "district": "Kipp Nor Cal",
+        "owner": "Sarah Hough",
+        "items": [
+          "Account for provider vacancies",
+          "Prepare updated data list",
+          "Finalize BTS deck",
+          "Execute new MOU"
         ]
       },
       {
         "district": "Siskiyou County Office of Education",
         "owner": "Daisy Leahy",
         "items": [
-          "Plan district expansion"
+          "Develop expansion plan for district"
         ]
       }
     ],
     "feedback_themes": [
       {
-        "theme": "Communication gaps around referral status, no-shows, and session updates",
+        "theme": "Referral conversion, no-shows, and discharge communication",
         "sentiment": "needs_improvement",
         "examples": [
-          "Horizon Charters needs better notification when students are no-shows and clearer referral status updates.",
-          "Kipp Nor Cal: 57 referrals but only 7 in care; needs dashboard monitoring and earlier alerts before closing care requests.",
-          "Snowline Joint: staff frustrated by lack of appointment notifications during school hours for scheduling purposes."
+          "Horizon Charters: Staff need better notification of no-shows and clearer referral status updates.",
+          "Kipp Nor Cal: 57 referrals but only 7 in care; dashboard monitoring flagged as critical BTS need.",
+          "Fulton County: Frustrated that 6 students signed up but only 1 received services in a timely way."
         ]
       },
       {
-        "theme": "Positive momentum and program growth in year two",
+        "theme": "Appointment scheduling transparency for school staff",
+        "sentiment": "needs_improvement",
+        "examples": [
+          "Snowline Joint: Staff need easy notification of appointments during school hours to plan their day.",
+          "Jefferson County: All service communications must be triaged through counselors; scheduling coordination needed.",
+          "Rowland Unified: Requested an emergency/escalation phone number for after-hours clinical issues."
+        ]
+      },
+      {
+        "theme": "Positive program reception and growth momentum",
         "sentiment": "working_well",
         "examples": [
-          "Lammersville Joint is looking forward to year two with strong satisfaction.",
-          "Escalon saw referrals increase significantly compared to the previous year and is pleased.",
-          "Chicago Heights 170: first year described as a good year; Daybreak seen as a viable resource."
+          "Chicago Heights 170: First year was strong; Daybreak viewed as a viable and helpful resource.",
+          "Lammersville Joint: Looking forward to year 2 with enthusiasm.",
+          "Escalon: Referrals increased significantly compared to the previous year; leadership is pleased."
         ]
       },
       {
-        "theme": "Need for more resources, marketing, and awareness to drive utilization",
+        "theme": "Marketing materials and family-facing content quality",
         "sentiment": "needs_improvement",
         "examples": [
-          "Freeport 145: year two focus on more advertising and getting the word out.",
-          "Adelanto Elementary: marketing content needs to feel more friendly and approachable.",
-          "Oconee County: requests materials on school avoidance and anxiety for families who don't recognize symptoms."
-        ]
-      },
-      {
-        "theme": "Insurance, access, and logistical process concerns",
-        "sentiment": "needs_improvement",
-        "examples": [
-          "Belmont-Redwood Shores: needs more transparency on denials for self-funded and self-insured plans.",
-          "Fulton County: dissatisfied that only 1 of 6 enrolled students received services given long wait times.",
-          "Jefferson County: all services must be triaged through counselors; needs better scheduling communication."
+          "Adelanto Elementary: Marketing content needs to feel more friendly and approachable.",
+          "Oconee County: Requested materials on school avoidance and anxiety for parents who miss physical symptoms.",
+          "White County: Wants printed flyers suitable for food drives and community back-to-school events."
         ]
       }
     ]
